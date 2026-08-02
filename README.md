@@ -91,4 +91,32 @@ This project is open source. Check the repository's `LICENSE` file for details.
 
 ---
 ## Contributors 
-<!-- readme: contributors -start --> <!-- readme: contributors -end -->
+<!-- readme: contributors -start -->
+<table>
+	<tbody>
+		<tr>
+            <td align="center">
+                <a href="https://github.com/muhammadtahamirza">
+                    <img src="https://avatars.githubusercontent.com/u/199487328?v=4" width="80;" alt="muhammadtahamirza"/>
+                    <br />
+                    <sub><b>Taha Mirza</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/mahyda">
+                    <img src="https://avatars.githubusercontent.com/u/145860260?v=4" width="80;" alt="mahyda"/>
+                    <br />
+                    <sub><b>mahyda</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/mahyda07">
+                    <img src="https://avatars.githubusercontent.com/u/246886086?v=4" width="80;" alt="mahyda07"/>
+                    <br />
+                    <sub><b>Mahida Nayyar</b></sub>
+                </a>
+            </td>
+		</tr>
+	<tbody>
+</table>
+<!-- readme: contributors -end -->
